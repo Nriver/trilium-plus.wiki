@@ -1,5 +1,7 @@
 # Migrating from OneNote (user contributed)
 
+**This page describes a method to migrate via EverNote Legacy, but this app is no longer available/working.**
+
 ## Prep Onenote notes for best compatibility
 
 - Remove Onenote Tags and replace with Emoji if possible (Onenote Tags will get imported into trilium as an image which clutters the Trilium tree somewhat)
